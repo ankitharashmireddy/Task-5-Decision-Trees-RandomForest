@@ -9,8 +9,6 @@ This project builds and evaluates two tree-based machine learning models — a D
 
 The notebook explores how Decision Tree depth affects overfitting, uses 5-fold stratified cross-validation to select a tree depth, compares the selected Decision Tree with a full-depth tree and a Random Forest, visualises the tree, and examines Random Forest feature importances.
 
-> **Disclaimer:** This is an educational machine-learning exercise, not a medical diagnostic tool. Model predictions must not be used for clinical decisions.
-
 ## Objectives
 
 - Load and explore the UCI Heart Disease (Statlog) dataset.
